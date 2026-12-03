@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "Modules/ModuleManager.h"
+#include "UObject/UnrealType.h"
 
 DECLARE_LOG_CATEGORY_EXTERN(LogSteadyCam, Verbose, All);
 
@@ -16,6 +17,6 @@ public:
 	virtual void ShutdownModule() override;
 private:
 	virtual void OnWorldReady(UWorld* World, const UWorld::InitializationValues IVS);
-
+	
 	FDelegateHandle PostWorldInitHandle;
 };

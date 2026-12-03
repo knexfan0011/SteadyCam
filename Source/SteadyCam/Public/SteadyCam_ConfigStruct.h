@@ -87,6 +87,96 @@ public:
     UPROPERTY(BlueprintReadWrite)
     bool GasMaskEquip_01_CameraAnimSequence{};
 
+    UPROPERTY(BlueprintReadWrite)
+    bool MedkitUse_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool MedkitUse_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool MedkitUse_03_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool NobeliskExplosion_01{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ParachuteDeploy_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RebargunPrimary_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RebargunReload_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RebargunSprint_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Rebargun_AmmoSwap_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RiflePrimary_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Run_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_03_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_04_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankHit_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_03_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_04_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_01{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_02{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_03{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_04{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearAttackLeft_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearAttackRight_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearAttack_02_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearStinger_01_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ZiplineAttach_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ZiplineDetach_01_CameraAnimSequence{};
+
     /* Retrieves active configuration value and returns object of this struct containing it */
     static FSteadyCam_ConfigStruct GetActiveConfig(UObject* WorldContext) {
         FSteadyCam_ConfigStruct ConfigStruct{};
