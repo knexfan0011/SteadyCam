@@ -1,6 +1,7 @@
 // Copyright Epic Games, Inc. All Rights Reserved.
 
 #include "SteadyCam.h"
+#include "SteadyCam_ConfigStruct.h"
 
 #include "Modules/ModuleManager.h"
 #include "UObject/UObjectGlobals.h"
@@ -92,6 +93,9 @@ void FSteadyCamModule::StartupModule()
 {
 	UE_LOG(LogSteadyCam, Display, TEXT("SteadyCam starting up"));
 
+	PostWorldInitHandle = FWorldDelegates::OnPostWorldInitialization.AddRaw(
+		this, &FSteadyCamModule::OnWorldReady);
+
 	IAssetRegistry& AssetRegistry =
 		FModuleManager::LoadModuleChecked<FAssetRegistryModule>("AssetRegistry").Get();
 
@@ -127,8 +131,58 @@ void FSteadyCamModule::StartupModule()
 	}
 }
 
+void FSteadyCamModule::OnWorldReady(UWorld* World, const UWorld::InitializationValues IVS)
+{
+	UE_LOG(LogSteadyCam, Display, TEXT("SteadyCam::OnWorldReady called"));
+
+	if (!World || !World->IsGameWorld()) return;
+	// Early engine-init world: no game instance yet, config system not available
+	if (!World->GetGameInstance()) return;
+
+	const FSteadyCam_ConfigStruct Config = FSteadyCam_ConfigStruct::GetActiveConfig(World);
+
+	//bool flag = Config.Gas_Mask_Equip;
+	UE_LOG(LogSteadyCam, Display, TEXT("Config loaded: Gas_Mask_Equip = %s"), Config.Gas_Mask_Equip ? TEXT("+true") : TEXT("+false"));
+	if (!Config.Gas_Mask_Equip) return;  // Config false --> Nothing happens --> Anim still plays
+	//										Config true  --> Below happens --> Anim disabled
+
+	IAssetRegistry& AssetRegistry =
+		FModuleManager::LoadModuleChecked<FAssetRegistryModule>("AssetRegistry").Get();
+
+	TArray<FAssetData> Assets;
+	AssetRegistry.GetAssetsByPath(
+		FName(TEXT("/Game/FactoryGame/Character/Player/CameraShake")),
+		Assets,
+		/*bRecursive=*/ false);
+	const FTopLevelAssetPath CameraAnimClass(TEXT("/Script/TemplateSequence"), TEXT("CameraAnimationSequence"));
+
+	for (const FAssetData& Asset : Assets)
+	{
+		if (Asset.AssetClassPath != CameraAnimClass) continue;
+
+		const FString Name = Asset.AssetName.ToString();
+		if (Name != TEXT("GasMaskEquip_01_CameraAnimSequence")) continue;
+
+		UMovieSceneSequence* Sequence = Cast<UMovieSceneSequence>(Asset.GetAsset());
+		if (!Sequence)
+		{
+			UE_LOG(LogSteadyCam, Warning, TEXT("Could not load %s"), *Name);
+			continue;
+		}
+
+		int32 SectionCount = 0;
+		const int32 Muted = MuteSequence(Sequence, SectionCount);
+
+		// Keep the loaded asset alive so our change isn't lost to garbage collection
+		Sequence->AddToRoot();
+
+		UE_LOG(LogSteadyCam, Display, TEXT("%s: muted %d of %d sections"), *Name, Muted, SectionCount);
+	}
+}
+
 void FSteadyCamModule::ShutdownModule()
 {
+	FWorldDelegates::OnPostWorldInitialization.Remove(PostWorldInitHandle);
 }
 
 #undef LOCTEXT_NAMESPACE

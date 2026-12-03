@@ -14,4 +14,8 @@ public:
 	/** IModuleInterface implementation */
 	virtual void StartupModule() override;
 	virtual void ShutdownModule() override;
+private:
+	virtual void OnWorldReady(UWorld* World, const UWorld::InitializationValues IVS);
+
+	FDelegateHandle PostWorldInitHandle;
 };
