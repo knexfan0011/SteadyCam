@@ -10,7 +10,82 @@ struct FSteadyCam_ConfigStruct {
     GENERATED_BODY()
 public:
     UPROPERTY(BlueprintReadWrite)
-    bool Gas_Mask_Equip{};
+    bool Boombox_Boom_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Equip_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Load_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Stinger_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_TapeSwitch_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool BuildGunMine_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool CameraAnimLandSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPodIntro_01_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPodLanding_01_CameraSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPodShake{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPod_01_CameraSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Eat_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool EmoteSignCameraANimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_BuildgunSpin01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Clap01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Facepalm_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Fingerguns_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Fingerguns_JUICY_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Heart_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_RPS_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_ThumbsDown_CameraAnimationSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_ThumbsUp_CameraAnimationSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Wave_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool FrackerShake_01{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool FrackerShake_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool GasMaskEquip_01_CameraAnimSequence{};
 
     /* Retrieves active configuration value and returns object of this struct containing it */
     static FSteadyCam_ConfigStruct GetActiveConfig(UObject* WorldContext) {

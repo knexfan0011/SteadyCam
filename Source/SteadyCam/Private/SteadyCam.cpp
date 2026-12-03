@@ -142,8 +142,8 @@ void FSteadyCamModule::OnWorldReady(UWorld* World, const UWorld::InitializationV
 	const FSteadyCam_ConfigStruct Config = FSteadyCam_ConfigStruct::GetActiveConfig(World);
 
 	//bool flag = Config.Gas_Mask_Equip;
-	UE_LOG(LogSteadyCam, Display, TEXT("Config loaded: Gas_Mask_Equip = %s"), Config.Gas_Mask_Equip ? TEXT("+true") : TEXT("+false"));
-	if (!Config.Gas_Mask_Equip) return;  // Config false --> Nothing happens --> Anim still plays
+	UE_LOG(LogSteadyCam, Display, TEXT("Config loaded: Gas_Mask_Equip = %s"), Config.GasMaskEquip_01_CameraAnimSequence ? TEXT("+true") : TEXT("+false"));
+	if (!Config.GasMaskEquip_01_CameraAnimSequence) return;  // Config false --> Nothing happens --> Anim still plays
 	//										Config true  --> Below happens --> Anim disabled
 
 	IAssetRegistry& AssetRegistry =
