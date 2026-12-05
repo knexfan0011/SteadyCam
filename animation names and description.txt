@@ -18,10 +18,10 @@ Boombox_TapeSwitch_01_CameraAnimSequence
 Changing the tape in the boombox
 
 BuildGunMine_01_CameraAnimSequence
-
+Manual mining
 
 CameraAnimLandSequence
-
+Landing on ground after falling (any distance)
 
 DropPodIntro_01_CamerAnimSequence
 
@@ -36,100 +36,101 @@ DropPod_01_CameraSequence
 
 
 Eat_02_CameraAnimSequence
-
+Eating Nut/Berry/Bacon
 
 EmoteSignCameraANimSequence
-
+???
 
 Emote_BuildgunSpin01_CameraAnimSequence
-
+Twirl It Emote
 
 Emote_Clap01_CameraAnimSequence
-
+Clap Emote
 
 Emote_Facepalm_CameraAnimSequence
-
+Facepalm Emote
 
 Emote_Fingerguns_CameraAnimSequence
-
+Finger Guns Emote
 
 Emote_Fingerguns_JUICY_CameraAnimSequence
-
+???(Idea: Finger Guns emote aimed at other player? Or some enemy/npc?)
 
 Emote_Heart_CameraAnimSequence
-
+Heart <3 Emote
 
 Emote_RPS_CameraAnimSequence
-
+Every Rock-Paper-Scissors Emote
 
 Emote_ThumbsDown_CameraAnimationSequence
-
+Thumbs Down Emote
 
 Emote_ThumbsUp_CameraAnimationSequence
-
+Thumbs Up Emote
 
 Emote_Wave_CameraAnimSequence
-
+Wave Emote
 
 FrackerShake_01
-
+???
 
 FrackerShake_01_CameraAnimSequence
-
+???
 
 GasMaskEquip_01_CameraAnimSequence
-
+Equipping Gas Mask from inventory
 
 MedkitUse_01_CameraAnimSequence
-
+Using Inhaler (Randomized 1-3)
 
 MedkitUse_02_CameraAnimSequence
-
+Using Inhaler (Randomized 1-3)
 
 MedkitUse_03_CameraAnimSequence
-
+Using Inhaler (Randomized 1-3)
 
 NobeliskExplosion_01
-
+??? (Might be nuclear nobelisk only?)
 
 ParachuteDeploy_CameraAnimSequence
-
+Deploying Parachute
 
 RebargunPrimary_02_CameraAnimSequence
-
+Shooting Rebargun
 
 RebargunReload_CameraAnimSequence
-
+Reloading Rebargun
 
 RebargunSprint_CameraAnimSequence
-
+???
 
 Rebargun_AmmoSwap_CameraAnimSequence
-
+Switching Rebargun ammo type
 
 RiflePrimary_01_CameraAnimSequence
-
+Shooting rifle
 
 Run_01_CameraAnimSequence
-
+???
 
 ShockShankAttack_01_CameraAnimSequence
-
+Xeno-Zapper (Randomized 1-3)
 
 ShockShankAttack_02_CameraAnimSequence
-
+Xeno-Zapper (Randomized 1-3)
 
 ShockShankAttack_03_CamerAnimSequence
-
+Xeno-Zapper (Randomized 1-3)
 
 ShockShankAttack_04_CameraAnimSequence
-
+Left fist followup
 
 ShockShankHit_01_CameraAnimSequence
-
+Hit anything with Xeno-Zapper OR Xeno-Basher
+??? (Idea: Get hit by Xeno zapper in Multiplayer)
 
 SpaceElevatorImpact_01_CameraAnimSequence
-
+??? (Not construction of Space Elevator)
 
 SpaceElevatorImpact_02_CameraAnimSequence
 
@@ -153,19 +154,19 @@ SpelevatorImpact_04
 
 
 StunSpearAttackLeft_CamerAnimSequence
-
+Xeno-Basher Left-To-Right swing
 
 StunSpearAttackRight_CamerAnimSequence
-
+Xeno-Basher Right-To-Left swing
 
 StunSpearAttack_02_CamerAnimSequence
-
+???
 
 StunSpearStinger_01_CamerAnimSequence
-
+???
 
 ZiplineAttach_01_CameraAnimSequence
-
+Attach to powerline with Zipline
 
 ZiplineDetach_01_CameraAnimSequence						
-
+Detach from powerline with Zipline
