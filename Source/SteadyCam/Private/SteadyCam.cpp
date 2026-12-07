@@ -285,7 +285,7 @@ void FSteadyCamModule::OnWorldReady(UWorld* World, const UWorld::InitializationV
 		// Keep the loaded asset alive so our change isn't lost to garbage collection
 		Sequence->AddToRoot();
 
-		UE_LOG(LogSteadyCam, Display, TEXT("%s: muted %d of %d sections"), *Name.ToString(), Muted, SectionCount);
+		UE_LOG(LogSteadyCam, Display, TEXT("%d of %d sections %s of %s "), Muted, SectionCount, enabledValue ? TEXT("enabled") : TEXT("muted"), *Name.ToString());
 	}
 }
 
