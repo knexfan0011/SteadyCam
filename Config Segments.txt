@@ -2,13 +2,9 @@ Common/Locomotion/non-tool-interaction:
 CameraAnimLandSequence
 BuildGunMine_01_CameraAnimSequence
 
-Gas Mask:
+Equipment:
 GasMaskEquip_01_CameraAnimSequence
-
-Parachute:
 ParachuteDeploy_CameraAnimSequence
-
-ZipLine:
 ZiplineAttach_01_CameraAnimSequence
 ZiplineDetach_01_CameraAnimSequence
 
