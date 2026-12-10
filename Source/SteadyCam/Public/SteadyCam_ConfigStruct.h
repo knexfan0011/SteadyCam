@@ -4,6 +4,19 @@
 #include "Engine/Engine.h"
 #include "SteadyCam_ConfigStruct.generated.h"
 
+struct FSteadyCam_ConfigStruct_Header_Title;
+
+USTRUCT(BlueprintType)
+struct FSteadyCam_ConfigStruct_Header_Title {
+    GENERATED_BODY()
+public:
+    UPROPERTY(BlueprintReadWrite)
+    bool CameraAnimLandSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SubElem2{};
+};
+
 /* Struct generated from Mod Configuration Asset '/SteadyCam/SteadyCam_Config' */
 USTRUCT(BlueprintType)
 struct FSteadyCam_ConfigStruct {
@@ -28,7 +41,7 @@ public:
     bool BuildGunMine_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool CameraAnimLandSequence{};
+    bool CameraOLDAnimLandSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool DropPodIntro_01_CamerAnimSequence{};
@@ -176,6 +189,9 @@ public:
 
     UPROPERTY(BlueprintReadWrite)
     bool ZiplineDetach_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    FSteadyCam_ConfigStruct_Header_Title Header_Title{};
 
     /* Retrieves active configuration value and returns object of this struct containing it */
     static FSteadyCam_ConfigStruct GetActiveConfig(UObject* WorldContext) {

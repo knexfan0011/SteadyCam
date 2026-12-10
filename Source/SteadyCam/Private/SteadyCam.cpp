@@ -3,6 +3,8 @@
 #include "SteadyCam.h"
 #include "SteadyCam_ConfigStruct.h"
 
+#include <any>
+
 #include "Modules/ModuleManager.h"
 #include "UObject/UnrealType.h"
 #include "UObject/UObjectGlobals.h"
@@ -111,11 +113,38 @@ static const TArray<FString> allAnimNames = {
 	TEXT("ZiplineDetach_01_CameraAnimSequence")
 };
 
-static bool GetAnimEnabled(const FSteadyCam_ConfigStruct& Config, const FName& AnimName, bool bDefault = false) {
-	const UScriptStruct* Struct = FSteadyCam_ConfigStruct::StaticStruct();
+static bool FindBoolInStruct(const UStruct* Struct, const void* Container, const FName& Name, bool& OutValue)
+{
+	UE_LOG(LogSteadyCam, Display, TEXT("Looking for '%s' in Struct '%s'"), *Name.ToString(), *Struct->GetFName().ToString());
+	
+	// Direct hit on this level
+	if (const FBoolProperty* BoolProp = CastField<FBoolProperty>(Struct->FindPropertyByName(Name)))
+	{
+		OutValue = BoolProp->GetPropertyValue_InContainer(Container);
+		UE_LOG(LogSteadyCam, Display, TEXT("Found it! Value is '%s'"), OutValue ? TEXT("enabled") : TEXT("muted"));
+		return true;
+	}
+	else {
+		UE_LOG(LogSteadyCam, Display, TEXT("Couldn't find it :("));
+	}
 
-	if (const FBoolProperty* Prop = CastField<FBoolProperty>(Struct->FindPropertyByName(AnimName))) {
-		return Prop->GetPropertyValue_InContainer(&Config);
+	// Otherwise descend into nested structs (sections)
+	for (TFieldIterator<FStructProperty> It(Struct); It; ++It)
+	{
+		const void* InnerContainer = It->ContainerPtrToValuePtr<void>(Container);
+		if (FindBoolInStruct(It->Struct, InnerContainer, Name, OutValue))
+		{
+			return true;
+		}
+	}
+	return false;
+}
+
+static bool GetAnimEnabled(const FSteadyCam_ConfigStruct& Config, const FName& AnimName, bool bDefault = false) {
+	bool Value = bDefault;
+	if (FindBoolInStruct(FSteadyCam_ConfigStruct::StaticStruct(), &Config, AnimName, Value))
+	{
+		return Value;
 	}
 
 	UE_LOG(LogSteadyCam, Warning, TEXT("No Config Entry for '%s', using default %d"), *AnimName.ToString(), bDefault);
