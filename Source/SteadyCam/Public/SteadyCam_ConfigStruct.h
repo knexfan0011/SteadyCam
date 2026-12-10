@@ -4,17 +4,56 @@
 #include "Engine/Engine.h"
 #include "SteadyCam_ConfigStruct.generated.h"
 
-struct FSteadyCam_ConfigStruct_Header_Title;
+struct FSteadyCam_ConfigStruct_General_Movement;
+struct FSteadyCam_ConfigStruct_Equipment;
 
 USTRUCT(BlueprintType)
-struct FSteadyCam_ConfigStruct_Header_Title {
+struct FSteadyCam_ConfigStruct_General_Movement {
     GENERATED_BODY()
 public:
     UPROPERTY(BlueprintReadWrite)
     bool CameraAnimLandSequence{};
+};
+
+USTRUCT(BlueprintType)
+struct FSteadyCam_ConfigStruct_Equipment {
+    GENERATED_BODY()
+public:
+    UPROPERTY(BlueprintReadWrite)
+    bool BuildGunMine_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool SubElem2{};
+    bool ParachuteDeploy_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ZiplineAttach_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ZiplineDetach_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool MedkitUse_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool MedkitUse_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool MedkitUse_03_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Eat_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool GasMaskEquip_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Boom_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Equip_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_TapeSwitch_01_CameraAnimSequence{};
 };
 
 /* Struct generated from Mod Configuration Asset '/SteadyCam/SteadyCam_Config' */
@@ -23,10 +62,10 @@ struct FSteadyCam_ConfigStruct {
     GENERATED_BODY()
 public:
     UPROPERTY(BlueprintReadWrite)
-    bool Boombox_Boom_01_CameraAnimSequence{};
+    bool OLDBoombox_Boom_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool Boombox_Equip_01_CameraAnimSequence{};
+    bool OLDBoombox_Equip_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool Boombox_Load_01_CameraAnimSequence{};
@@ -35,10 +74,10 @@ public:
     bool Boombox_Stinger_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool Boombox_TapeSwitch_01_CameraAnimSequence{};
+    bool OLDBoombox_TapeSwitch_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool BuildGunMine_01_CameraAnimSequence{};
+    bool OLDBuildGunMine_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool CameraOLDAnimLandSequence{};
@@ -56,7 +95,7 @@ public:
     bool DropPod_01_CameraSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool Eat_02_CameraAnimSequence{};
+    bool OLDEat_02_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool EmoteSignCameraANimSequence{};
@@ -98,22 +137,22 @@ public:
     bool FrackerShake_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool GasMaskEquip_01_CameraAnimSequence{};
+    bool OLDGasMaskEquip_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool MedkitUse_01_CameraAnimSequence{};
+    bool OLDMedkitUse_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool MedkitUse_02_CameraAnimSequence{};
+    bool OLDMedkitUse_02_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool MedkitUse_03_CameraAnimSequence{};
+    bool OLDMedkitUse_03_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool NobeliskExplosion_01{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ParachuteDeploy_CameraAnimSequence{};
+    bool OLDParachuteDeploy_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool RebargunPrimary_02_CameraAnimSequence{};
@@ -185,13 +224,16 @@ public:
     bool StunSpearStinger_01_CamerAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ZiplineAttach_01_CameraAnimSequence{};
+    bool OLDZiplineAttach_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ZiplineDetach_01_CameraAnimSequence{};
+    bool OLDZiplineDetach_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    FSteadyCam_ConfigStruct_Header_Title Header_Title{};
+    FSteadyCam_ConfigStruct_General_Movement General_Movement{};
+
+    UPROPERTY(BlueprintReadWrite)
+    FSteadyCam_ConfigStruct_Equipment Equipment{};
 
     /* Retrieves active configuration value and returns object of this struct containing it */
     static FSteadyCam_ConfigStruct GetActiveConfig(UObject* WorldContext) {

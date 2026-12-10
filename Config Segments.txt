@@ -1,12 +1,19 @@
 Common/Locomotion/non-tool-interaction:
 CameraAnimLandSequence
-ParachuteDeploy_CameraAnimSequence
 
 Equipment:
 BuildGunMine_01_CameraAnimSequence
-GasMaskEquip_01_CameraAnimSequence
+ParachuteDeploy_CameraAnimSequence
 ZiplineAttach_01_CameraAnimSequence
 ZiplineDetach_01_CameraAnimSequence
+MedkitUse_01_CameraAnimSequence
+MedkitUse_02_CameraAnimSequence
+MedkitUse_03_CameraAnimSequence
+Eat_02_CameraAnimSequence
+GasMaskEquip_01_CameraAnimSequence
+Boombox_Boom_01_CameraAnimSequence
+Boombox_Equip_01_CameraAnimSequence
+Boombox_TapeSwitch_01_CameraAnimSequence
 
 Rifle:
 RiflePrimary_01_CameraAnimSequence
@@ -25,17 +32,6 @@ ShockShankAttack_04_CameraAnimSequence
 Xeno-Basher:
 StunSpearAttackLeft_CamerAnimSequence
 StunSpearAttackRight_CamerAnimSequence
-
-Healing:
-MedkitUse_01_CameraAnimSequence
-MedkitUse_02_CameraAnimSequence
-MedkitUse_03_CameraAnimSequence
-Eat_02_CameraAnimSequence
-
-Boombox:
-Boombox_Boom_01_CameraAnimSequence
-Boombox_Equip_01_CameraAnimSequence
-Boombox_TapeSwitch_01_CameraAnimSequence
 
 Emotes:
 Emote_BuildgunSpin01_CameraAnimSequence
@@ -56,9 +52,6 @@ DropPodIntro_01_CamerAnimSequence
 DropPodLanding_01_CameraSequence
 DropPodShake
 DropPod_01_CameraSequence	
-
-
-
 
 
 UNKNOWN:
