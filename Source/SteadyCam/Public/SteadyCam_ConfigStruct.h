@@ -6,6 +6,7 @@
 
 struct FSteadyCam_ConfigStruct_General_Movement;
 struct FSteadyCam_ConfigStruct_Equipment;
+struct FSteadyCam_ConfigStruct_Weapons;
 
 USTRUCT(BlueprintType)
 struct FSteadyCam_ConfigStruct_General_Movement {
@@ -54,6 +55,41 @@ public:
 
     UPROPERTY(BlueprintReadWrite)
     bool Boombox_TapeSwitch_01_CameraAnimSequence{};
+};
+
+USTRUCT(BlueprintType)
+struct FSteadyCam_ConfigStruct_Weapons {
+    GENERATED_BODY()
+public:
+    UPROPERTY(BlueprintReadWrite)
+    bool RiflePrimary_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RebargunPrimary_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RebargunReload_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Rebargun_AmmoSwap_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_03_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankAttack_04_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearAttackLeft_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearAttackRight_CamerAnimSequence{};
 };
 
 /* Struct generated from Mod Configuration Asset '/SteadyCam/SteadyCam_Config' */
@@ -155,34 +191,34 @@ public:
     bool OLDParachuteDeploy_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool RebargunPrimary_02_CameraAnimSequence{};
+    bool OLDRebargunPrimary_02_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool RebargunReload_CameraAnimSequence{};
+    bool OLDRebargunReload_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool RebargunSprint_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool Rebargun_AmmoSwap_CameraAnimSequence{};
+    bool OLDRebargun_AmmoSwap_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool RiflePrimary_01_CameraAnimSequence{};
+    bool OLDRiflePrimary_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool Run_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ShockShankAttack_01_CameraAnimSequence{};
+    bool OLDShockShankAttack_01_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ShockShankAttack_02_CameraAnimSequence{};
+    bool OLDShockShankAttack_02_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ShockShankAttack_03_CamerAnimSequence{};
+    bool OLDShockShankAttack_03_CamerAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool ShockShankAttack_04_CameraAnimSequence{};
+    bool OLDShockShankAttack_04_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool ShockShankHit_01_CameraAnimSequence{};
@@ -212,10 +248,10 @@ public:
     bool SpelevatorImpact_04{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool StunSpearAttackLeft_CamerAnimSequence{};
+    bool OLDStunSpearAttackLeft_CamerAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool StunSpearAttackRight_CamerAnimSequence{};
+    bool OLDStunSpearAttackRight_CamerAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool StunSpearAttack_02_CamerAnimSequence{};
@@ -234,6 +270,9 @@ public:
 
     UPROPERTY(BlueprintReadWrite)
     FSteadyCam_ConfigStruct_Equipment Equipment{};
+
+    UPROPERTY(BlueprintReadWrite)
+    FSteadyCam_ConfigStruct_Weapons Weapons{};
 
     /* Retrieves active configuration value and returns object of this struct containing it */
     static FSteadyCam_ConfigStruct GetActiveConfig(UObject* WorldContext) {
