@@ -8,6 +8,7 @@ struct FSteadyCam_ConfigStruct_General_Movement;
 struct FSteadyCam_ConfigStruct_Equipment;
 struct FSteadyCam_ConfigStruct_Weapons;
 struct FSteadyCam_ConfigStruct_Emotes;
+struct FSteadyCam_ConfigStruct_Misc_Unknown;
 
 USTRUCT(BlueprintType)
 struct FSteadyCam_ConfigStruct_General_Movement {
@@ -15,6 +16,83 @@ struct FSteadyCam_ConfigStruct_General_Movement {
 public:
     UPROPERTY(BlueprintReadWrite)
     bool CameraAnimLandSequence{};
+};
+
+USTRUCT(BlueprintType)
+struct FSteadyCam_ConfigStruct_Misc_Unknown {
+    GENERATED_BODY()
+public:
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPodIntro_01_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPodLanding_01_CameraSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPodShake{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool DropPod_01_CameraSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Load_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Boombox_Stinger_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool EmoteSignCameraANimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Emote_Fingerguns_JUICY_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool FrackerShake_01{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool FrackerShake_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool NobeliskExplosion_01{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool RebargunSprint_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool Run_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool ShockShankHit_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_01_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_02_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_03_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpaceElevatorImpact_04_CameraAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_01{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_02{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_03{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool SpelevatorImpact_04{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearAttack_02_CamerAnimSequence{};
+
+    UPROPERTY(BlueprintReadWrite)
+    bool StunSpearStinger_01_CamerAnimSequence{};
 };
 
 USTRUCT(BlueprintType)
@@ -131,78 +209,6 @@ struct FSteadyCam_ConfigStruct {
     GENERATED_BODY()
 public:
     UPROPERTY(BlueprintReadWrite)
-    bool Boombox_Load_01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool Boombox_Stinger_01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool DropPodIntro_01_CamerAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool DropPodLanding_01_CameraSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool DropPodShake{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool DropPod_01_CameraSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool EmoteSignCameraANimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool Emote_Fingerguns_JUICY_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool FrackerShake_01{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool FrackerShake_01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool NobeliskExplosion_01{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool RebargunSprint_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool Run_01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool ShockShankHit_01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpaceElevatorImpact_01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpaceElevatorImpact_02_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpaceElevatorImpact_03_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpaceElevatorImpact_04_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpelevatorImpact_01{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpelevatorImpact_02{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpelevatorImpact_03{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool SpelevatorImpact_04{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool StunSpearAttack_02_CamerAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool StunSpearStinger_01_CamerAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
     FSteadyCam_ConfigStruct_General_Movement General_Movement{};
 
     UPROPERTY(BlueprintReadWrite)
@@ -213,6 +219,9 @@ public:
 
     UPROPERTY(BlueprintReadWrite)
     FSteadyCam_ConfigStruct_Emotes Emotes{};
+
+    UPROPERTY(BlueprintReadWrite)
+    FSteadyCam_ConfigStruct_Misc_Unknown Misc_Unknown{};
 
     /* Retrieves active configuration value and returns object of this struct containing it */
     static FSteadyCam_ConfigStruct GetActiveConfig(UObject* WorldContext) {

@@ -24,16 +24,16 @@ CameraAnimLandSequence
 Landing on ground after falling (any distance)
 
 DropPodIntro_01_CamerAnimSequence
-
+Pioneer Exiting Droppod
 
 DropPodLanding_01_CameraSequence
-
+???
 
 DropPodShake
-
+???
 
 DropPod_01_CameraSequence
-
+???
 
 Eat_02_CameraAnimSequence
 Eating Nut/Berry/Bacon
