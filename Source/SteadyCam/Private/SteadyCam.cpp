@@ -3,8 +3,6 @@
 #include "SteadyCam.h"
 #include "SteadyCam_ConfigStruct.h"
 
-#include <any>
-
 #include "Modules/ModuleManager.h"
 #include "UObject/UnrealType.h"
 #include "UObject/UObjectGlobals.h"
