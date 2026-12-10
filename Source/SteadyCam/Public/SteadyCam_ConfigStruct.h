@@ -152,34 +152,7 @@ public:
     bool EmoteSignCameraANimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_BuildgunSpin01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_Clap01_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_Facepalm_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_Fingerguns_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
     bool Emote_Fingerguns_JUICY_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_Heart_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_RPS_CameraAnimSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_ThumbsDown_CameraAnimationSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_ThumbsUp_CameraAnimationSequence{};
-
-    UPROPERTY(BlueprintReadWrite)
-    bool OLDEmote_Wave_CameraAnimSequence{};
 
     UPROPERTY(BlueprintReadWrite)
     bool FrackerShake_01{};
