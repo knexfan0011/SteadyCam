@@ -75,7 +75,8 @@ FrackerShake_01
 ???
 
 FrackerShake_01_CameraAnimSequence
-???
+Periodic Shake from Resource Well Pressurizer
+Note: Also controlled by Vanilla Settings at Accessibility>"Camera Shake Intensity"
 
 GasMaskEquip_01_CameraAnimSequence
 Equipping Gas Mask from inventory
@@ -127,30 +128,40 @@ Left fist followup
 
 ShockShankHit_01_CameraAnimSequence
 Hit anything with Xeno-Zapper OR Xeno-Basher
-??? (Idea: Get hit by Xeno zapper in Multiplayer)
+
 
 SpaceElevatorImpact_01_CameraAnimSequence
-??? (Not construction of Space Elevator)
+Construction of Space Elevator Part 1
+Note: Also controlled by Vanilla Settings at Accessibility>"Camera Shake Intensity"
 
 SpaceElevatorImpact_02_CameraAnimSequence
-
+Construction of Space Elevator Part 2
+Note: Also controlled by Vanilla Settings at Accessibility>"Camera Shake Intensity"
 
 SpaceElevatorImpact_03_CameraAnimSequence
-
+Construction of Space Elevator Part 3
+Note: Also controlled by Vanilla Settings at Accessibility>"Camera Shake Intensity"
 
 SpaceElevatorImpact_04_CameraAnimSequence
+Construction of Space Elevator Part 4
+Note: Also controlled by Vanilla Settings at Accessibility>"Camera Shake Intensity"
 
 
 SpelevatorImpact_01
-
+???
+Not construction of space elevator
 
 SpelevatorImpact_02
-
+???
+Not construction of space elevator
 
 SpelevatorImpact_03
-
+???
+Not construction of space elevator
 
 SpelevatorImpact_04
+???
+Not construction of space elevator
 
 
 StunSpearAttackLeft_CamerAnimSequence
